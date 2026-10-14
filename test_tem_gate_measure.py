@@ -15,7 +15,7 @@ from tem_gate_measure import (App, Measurement, VerticalMeasurement, detect_groo
 
 
 def synthetic():
-    pixels = np.full((100, 160, 3), 210, np.uint8)
+    pixels = np.full((100, 150, 3), 210, np.uint8)
     cv2.ellipse(pixels, (80, 50), (40, 15), 0, 0, 360, (40, 40, 40), -1)
     cv2.ellipse(pixels, (80, 50), (35, 10), 0, 0, 360, (150, 150, 150), -1)
     return Image.fromarray(pixels)
@@ -23,10 +23,10 @@ def synthetic():
 
 REFERENCE_ROI = (17, 35, 94, 77)
 GROOVE_ROI = (108, 45, 155, 92)
-
+version="10.10.1"
 
 def vertical_synthetic(noise=0):
-    pixels = np.full((140, 200, 3), 190, np.uint8)
+    pixels = np.full((140, 200, 3), 190, np.uint8) #fullone
     cv2.ellipse(pixels, (55, 55), (30, 12), 0, 0, 360, (30, 30, 30), -1)
     cv2.ellipse(pixels, (55, 55), (25, 7), 0, 0, 360, (140, 140, 140), -1)
     pixels[:76, 122:139] = 20  # B is the transition at y=75.5.
