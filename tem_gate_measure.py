@@ -11,9 +11,6 @@ from tkinter import filedialog, messagebox, ttk
 import cv2
 import numpy as np
 from PIL import Image, ImageDraw, ImageFont, ImageOps, ImageTk
-#AAAAAAAAAA
-#BBBBBBB
-#CCCCCC
 @dataclass
 class Measurement:
     roi: tuple[int, int, int, int]  # left, top, right-exclusive, bottom-exclusive
